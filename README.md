@@ -36,3 +36,12 @@ Plotly candlestick charts.
     requirements.txt
     README.md
     .gitignore
+
+
+# Instuction
+
+    1) move and rename your .csv file into Stage_6/data/sample.csv
+    2) cd Stage_6/
+    3) Python3 main.py --info    # get report about your data
+    4) Python3 main.py --chart   # clear data and show candlesticks
+    5) Python3 main.py --all     # get report, clear and show data

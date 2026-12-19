@@ -10,7 +10,7 @@ def build_parser():
     
     parser.add_argument(
         "file",
-        type=str
+        type=str,
         help="Name of CSV file",
     )
     parser.add_argument(

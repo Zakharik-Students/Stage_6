@@ -1,5 +1,5 @@
 import pandas as pd
-from config import SAMPLE_CSV, EXPECTED_COLUMNS
+from src.config import SAMPLE_CSV, EXPECTED_COLUMNS
 
 
 def load_data():

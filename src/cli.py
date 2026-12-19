@@ -23,7 +23,7 @@ def main(argv=None):
 
     # Load csv file
     try:
-        data = load_data()
+        data = load_data(args.file)
     except(FileNotFoundError, ValueError) as exc:
         print(f"Error: {exc}", file=sys.stderr)
         return 1                         # Error

@@ -7,6 +7,12 @@ def build_parser():
         prog="stage6",
         description="Load, validate, clean and chart CSV data.",
     )   
+    
+    parser.add_argument(
+        "file",
+        type=str
+        help="Name of CSV file",
+    )
     parser.add_argument(
         "--info",
         action="store_true",

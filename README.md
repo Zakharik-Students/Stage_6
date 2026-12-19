@@ -40,8 +40,8 @@ Plotly candlestick charts.
 
 # Instruction
 
-    1) move and rename your .csv file into Stage_6/data/sample.csv
+    1) move your .csv file into Stage_6/data/
     2) cd Stage_6/
-    3) python3 main.py --info    # get report about your data
-    4) python3 main.py --chart   # clear data and show candlesticks
-    5) python3 main.py --all     # get report, clear and show data
+    3) python3 main.py yourfilename.csv --info    # get report about your data
+    4) python3 main.py yourfilename.csv --chart   # clear data and show candlesticks
+    5) python3 main.py yourfilename.csv --all     # get report, clear and show data

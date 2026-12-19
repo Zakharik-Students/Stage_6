@@ -31,6 +31,7 @@ Plotly candlestick charts.
         cleaner.py         "fill Nans, duplicated, sort"
         chart.py           "plotly candlestick"
         cli.py             "argparse CLI entry"
+        parser.py
     main.py                "thin wrapper -> calls csl.main"
     requirements.txt
     README.md

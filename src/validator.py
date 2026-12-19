@@ -14,9 +14,9 @@ def validate(data): # -> dict
     nans = data.isna().sum()
     tick_date_dupls = data.duplicated(subset=["ticker", "date"]).sum()
     
-    return dict(
-            zip(["valid_dates", "nans", "tick_date_dupls", "date range"],
-            [valid_dates, nans, tick_date_dupls, f"{first_date} - {last_date}"])
-)
-
+    format_info = f"""\nValid_dates: {valid_dates}
+                    \nNans:\n{nans}
+                    \nTicker_date_duplicates: {tick_date_dupls}
+                    \nDate_range: {first_date} - {last_date}"""
+    return format_info
 

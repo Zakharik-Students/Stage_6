@@ -23,11 +23,3 @@ def show_candlestick(tick_data):  # -> open windows in browser
     fig.show()
 
 
-from loader import load_data
-from cleaner import clear_data
-
-data = load_data()
-data = clear_data(data)
-
-show_ticker_list(data, ["AAPL", "MSFT"])
-
